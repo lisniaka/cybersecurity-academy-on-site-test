@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 echo "Analyst: ($whoami)
-echo "Machine:
+echo "Machine:($hostname)
 echo "Date: ($date -%c)
