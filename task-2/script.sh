@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
-ping 127.0.0.1
-ping 8.8.8.8
-ping example.com
+ping -c 1 127.0.0.1
+ping -c 1 8.8.8.8
+ping -c 1 example.com
